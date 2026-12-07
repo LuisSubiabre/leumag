@@ -1,4 +1,4 @@
-import { FaBook, FaDownload, FaFileAlt, FaFilePdf, FaUserGraduate } from "react-icons/fa";
+import { FaBook, FaCloudDownloadAlt, FaDownload, FaFileAlt, FaFilePdf, FaUserGraduate } from "react-icons/fa";
 import { LinkCard, Page, PageHeader, Section } from "../components/ui/Page";
 
 /*
@@ -22,6 +22,46 @@ const SECCIONES = [
   //     { title: "Formato Poder Notarial", icon: FaFilePdf, href: "/docs/FORMATO-PODER-NOTARIAL-2026.pdf", meta: "PDF" },
   //   ],
   // },
+  {
+    id: "nuevos",
+    kicker: "Matrícula 2027",
+    title: "Estudiantes nuevos",
+    items: [
+      {
+        title: "Circular de Matrícula",
+        icon: FaFileAlt,
+        tone: "blue",
+        href: "https://docs.google.com/document/d/1W_1BB7_lEg79mvqhqGDxxwx-qrzTHF7Hx_dxEV5X9NE/edit?usp=sharing",
+        meta: "Google Docs",
+        action: "Ver circular",
+      },
+      {
+        title: "Formato Poder Notarial",
+        icon: FaFilePdf,
+        tone: "red",
+        href: "/docs/FORMATO-PODER-NOTARIAL-2027.pdf",
+        meta: "PDF",
+        action: "Ver formato",
+      },
+      {
+        title: "Descargar Paso 1",
+        icon: FaDownload,
+        tone: "green",
+        href: "/download/paso1_nuevos_2027.rar",
+        download: "paso1_nuevos_2027.rar",
+        meta: "Archivo .rar",
+        action: "Descargar",
+      },
+      {
+        title: "Alternativa WeTransfer",
+        icon: FaCloudDownloadAlt,
+        tone: "teal",
+        href: "https://wetransfer.com/downloads/24d8e1a1998ebe8c86f62039f4e8720820261207000407/1aff9396ac7b966087fe2423b71ace8520261207000617/5f4103?t_exp=1796861047&t_lsid=7f89f238-3b79-4d14-9bb5-db02f140c967&t_network=email&t_rid=ZW1haWx8NjczNTM1MDJiNjM1NTFjNmY2YTlkZmU5&t_s=download_link&t_ts=1796601847&trk=TRN_DL_WTP_01",
+        meta: "WeTransfer",
+        action: "Descargar Paso 1",
+      },
+    ],
+  },
   {
     id: "antiguos",
     kicker: "Matrícula 2027",
