@@ -1,4 +1,4 @@
-import { FaBook, FaCloudDownloadAlt, FaDownload, FaFileAlt, FaFilePdf, FaUserGraduate } from "react-icons/fa";
+import { FaBook, FaCalendarAlt, FaDownload, FaFileAlt, FaFilePdf, FaUserGraduate } from "react-icons/fa";
 import { LinkCard, Page, PageHeader, Section } from "../components/ui/Page";
 
 /*
@@ -26,7 +26,29 @@ const SECCIONES = [
     id: "nuevos",
     kicker: "Matrícula 2027",
     title: "Estudiantes nuevos",
+    aviso: (
+      <>
+        <p>
+          <strong>Estimados admitidos:</strong> informamos a aquellos apoderados de estudiantes
+          admitidos que se han visto imposibilitados de completar el <strong>Paso 1 virtual</strong> de
+          matrícula, que podrán realizarlo el día que les corresponde asistir presencialmente, de
+          acuerdo al calendario de citaciones.
+        </p>
+        <p className="lp-notice__important">
+          <strong>Martes 15 de diciembre</strong>, de 08:30 a 16:30 hrs. (conforme al horario de
+          citación de cada estudiante).
+        </p>
+      </>
+    ),
     items: [
+      {
+        title: "Horarios de Citación",
+        icon: FaCalendarAlt,
+        tone: "orange",
+        href: "/docs/CitacionesNuevos2027.pdf",
+        meta: "PDF",
+        action: "Ver citaciones",
+      },
       {
         title: "Circular de Matrícula",
         icon: FaFileAlt,
@@ -52,22 +74,40 @@ const SECCIONES = [
         meta: "Archivo .rar",
         action: "Descargar",
       },
-      {
-        title: "Alternativa WeTransfer",
-        icon: FaCloudDownloadAlt,
-        tone: "teal",
-        href: "https://wetransfer.com/downloads/24d8e1a1998ebe8c86f62039f4e8720820261207000407/1aff9396ac7b966087fe2423b71ace8520261207000617/5f4103?t_exp=1796861047&t_lsid=7f89f238-3b79-4d14-9bb5-db02f140c967&t_network=email&t_rid=ZW1haWx8NjczNTM1MDJiNjM1NTFjNmY2YTlkZmU5&t_s=download_link&t_ts=1796601847&trk=TRN_DL_WTP_01",
-        meta: "WeTransfer",
-        action: "Descargar Paso 1",
-      },
     ],
   },
   {
     id: "antiguos",
     kicker: "Matrícula 2027",
     title: "Estudiantes antiguos",
+    aviso: (
+      <>
+        <p>
+          Se encuentra disponible el <strong>calendario de citaciones</strong> para el proceso de
+          Matrícula 2027. En el documento podrán encontrar la fecha, horario y módulo asignado para
+          realizar la matrícula de su estudiante.
+        </p>
+        <p className="lp-notice__important">
+          <strong>Importante:</strong> los apoderados que mantengan situaciones pendientes de pago
+          correspondientes al arancel 2026, así como aquellos que aún no hayan realizado el Paso
+          N.º 1, deberán presentarse <strong>una hora antes</strong> del horario de citación indicado.
+        </p>
+        <p>
+          Solicitamos revisar atentamente la información y respetar el horario asignado, con el fin
+          de facilitar el desarrollo y la organización del proceso. Agradecemos desde ya su
+          colaboración y puntualidad.
+        </p>
+      </>
+    ),
     items: [
-      // { title: "Horarios de Citación", icon: FaFilePdf, href: "https://drive.google.com/drive/folders/1RK69p0dVA1zPfm6VJSRT5J-Y_zlWlYNY", meta: "Google Drive" },
+      {
+        title: "Horarios de Citación",
+        icon: FaCalendarAlt,
+        tone: "orange",
+        href: "/docs/CitacionesMatricula2027.pdf",
+        meta: "PDF",
+        action: "Ver citaciones",
+      },
       {
         title: "Circular Matrícula 2027",
         icon: FaFileAlt,
@@ -121,6 +161,11 @@ const MatriculaPage = () => {
 
       {SECCIONES.map((seccion) => (
         <Section key={seccion.id} id={seccion.id} kicker={seccion.kicker} title={seccion.title}>
+          {seccion.aviso && (
+            <div className="lp-card lp-notice" role="note" data-reveal>
+              {seccion.aviso}
+            </div>
+          )}
           <div className="lp-grid" data-reveal>
             {seccion.items.map((item) => (
               <LinkCard key={item.href} {...item} />
