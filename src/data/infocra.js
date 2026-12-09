@@ -1,5 +1,14 @@
 export const craInfo = [
-    {
+  {
+    id: 9,
+    title: "INFO-CRA 04",
+    description: "Segundo Semestre",
+    year: "2026",
+    link: "https://drive.google.com/file/d/1Q5-FXHoEEJc-gSDkCvsDou_o88BATXeD/view?usp=sharing",
+    image:
+      "https://res.cloudinary.com/dx219dazh/image/upload/v1796835868/FireShot_Capture_026_-_2026_-_Google_Drive_-_drive.google.com_f9rnmt.png",
+  },
+  {
     id: 8,
     title: "INFO-CRA 03",
     description: "Segundo Semestre",
