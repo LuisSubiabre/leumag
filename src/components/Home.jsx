@@ -31,11 +31,11 @@ import hero3 from "../assets/img/hero/3.png";
 import hero4 from "../assets/img/hero/4.png";
 import "./Home.css";
 
-const SHOW_HOME_MODAL = false;
+const SHOW_HOME_MODAL = true;
 const HOME_MODAL = {
-  title: "PEE",
+  title: "Beneficio Alimentación Escolar JUNAEB 2027",
   //youtubeId: "RHJzWcEYY9w",
-  image: "/images/electivos.png",
+  image: "/comunicados/junaeb-alimentacion-2027.png",
 };
 
 const FELICITACIONES_FORM_URL =

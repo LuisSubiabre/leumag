@@ -1,5 +1,20 @@
 export const comunicados = [
   {
+    id: 22,
+    titulo: "Beneficio Alimentación Escolar JUNAEB 2027",
+    fecha: "10-12-2026",
+    img: "/comunicados/junaeb-alimentacion-2027.png",
+    contenido: `<div>
+  <p>
+    Se informa a los interesados en obtener el <strong>Beneficio de Alimentación Escolar JUNAEB</strong>
+    para el año 2027, enviar <strong>Registro Social de Hogares actualizado</strong> al mail
+    <a href="mailto:vhernandez@liceoexperimental.cl">vhernandez@liceoexperimental.cl</a>,
+    indicando <strong>nombre completo del alumno/a</strong> y <strong>curso 2027</strong>.
+  </p>
+  <p><strong>Encargada Programa de Alimentación</strong></p>
+</div>`,
+  },
+  {
     id: 21,
     titulo: "Beca Vulnerabilidad Año 2027",
     fecha: "02-09-2026",
