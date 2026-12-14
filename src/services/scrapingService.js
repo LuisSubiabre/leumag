@@ -61,6 +61,7 @@ export const scrapeNoticias = async () => {
     noticias.sort((a, b) => b.fechaOrden - a.fechaOrden);
 
     // Eliminar la propiedad fechaOrden antes de devolver
+    // eslint-disable-next-line no-unused-vars
     return noticias.map(({ fechaOrden, ...noticia }) => noticia);
   } catch (error) {
     console.error("Error al realizar el scraping:", error);

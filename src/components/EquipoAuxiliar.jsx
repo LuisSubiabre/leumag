@@ -1,4 +1,3 @@
-import React from "react";
 import { Usuarios } from "./Usuarios";
 import demoImage from "../assets/img/funcionarios/demo.png";
 import hortiz from "../assets/img/funcionarios/hortiz.png";

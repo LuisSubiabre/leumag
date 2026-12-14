@@ -184,7 +184,7 @@ export default function UltimosVideos() {
       )}
 
       <div className="videos-grid">
-        {videos.map((video, index) => (
+        {videos.map((video) => (
           <div key={video.videoId} className="video-card">
             <a
               href={video.link}

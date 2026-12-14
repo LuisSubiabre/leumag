@@ -1,4 +1,3 @@
-import React from "react";
 import { Usuarios } from "./Usuarios";
 import demoImage from "../assets/img/funcionarios/demo.png";
 import avidal from "../assets/img/funcionarios/avidal.png";
@@ -181,7 +180,7 @@ const asistentes = [
   },
 ];
 
-export const EquipoAsistentes = (props) => {
+export const EquipoAsistentes = () => {
   return (
     <Container className="my-6">
       <hr />

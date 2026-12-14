@@ -26,16 +26,16 @@ import MapaComoLlegar from "./MapaComoLlegar";
 import HomeInfoCra from "./HomeInfoCra";
 import { useScrollReveal } from "./useHomeEffects";
 import { Cifra } from "./ui/Page";
-import hero1 from "../assets/img/hero/1.png";
-import hero2 from "../assets/img/hero/2.png";
-import hero3 from "../assets/img/hero/3.png";
-import hero4 from "../assets/img/hero/4.png";
+import hero1 from "../assets/img/hero/1.jpg";
+import hero2 from "../assets/img/hero/2.jpg";
+import hero3 from "../assets/img/hero/3.jpg";
+import hero4 from "../assets/img/hero/4.jpg";
 import "./Home.css";
 
 // Video de fondo de la sección "Nuestra identidad".
 const IDENTIDAD_VIDEO_ID = "nhaaBQ2o0zE";
 
-const SHOW_HOME_MODAL = true;
+const SHOW_HOME_MODAL = false;
 const HOME_MODAL = {
   title: "Beneficio Alimentación Escolar JUNAEB 2027",
   //youtubeId: "RHJzWcEYY9w",

@@ -1,6 +1,4 @@
-import React from "react";
 import { Usuarios } from "./Usuarios";
-import demoImage from '../assets/img/funcionarios/demo.png';
 import jvaldes from '../assets/img/funcionarios/jvaldes.png';
 import caraneda from '../assets/img/funcionarios/caraneda.png';
 import mlopez from '../assets/img/funcionarios/mlopez.png';
