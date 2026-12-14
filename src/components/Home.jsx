@@ -20,6 +20,7 @@ import Externos from "./Externos";
 import ComponentSae from "./sae";
 import UltimosComunicados from "./UltimosComunicados";
 import UltimosVideosScroll from "./UltimosVideosScroll";
+import HomeBandVideo from "./HomeBandVideo";
 import HomeModal from "./HomeModal";
 import MapaComoLlegar from "./MapaComoLlegar";
 import HomeInfoCra from "./HomeInfoCra";
@@ -30,6 +31,9 @@ import hero2 from "../assets/img/hero/2.png";
 import hero3 from "../assets/img/hero/3.png";
 import hero4 from "../assets/img/hero/4.png";
 import "./Home.css";
+
+// Video de fondo de la sección "Nuestra identidad".
+const IDENTIDAD_VIDEO_ID = "nhaaBQ2o0zE";
 
 const SHOW_HOME_MODAL = true;
 const HOME_MODAL = {
@@ -225,7 +229,8 @@ function Home() {
         </div>
       </section>
 
-      <section className="home-band home-band--ink">
+      <section className="home-band home-band--ink home-band--video">
+        <HomeBandVideo youtubeId={IDENTIDAD_VIDEO_ID} />
         <div className="home-wrap home-band__inner" data-reveal>
           <p className="home-band__eyebrow">Nuestra identidad</p>
           <h2>La verdad, a través de la razón</h2>

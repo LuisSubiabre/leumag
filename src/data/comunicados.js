@@ -1,5 +1,57 @@
 export const comunicados = [
   {
+    id: 23,
+    titulo: "Renovación / Postulación Becas de Mantención JUNAEB 2026-2027",
+    fecha: "11-12-2026",
+    img: "/comunicados/becas-mantencion-junaeb-2027.webp",
+    contenido: `<div>
+  <p>
+    Se informa el proceso de <strong>Renovación y Postulación a las Becas de Mantención JUNAEB 2026-2027</strong>.
+  </p>
+  <h5>1. Beca Presidente de la República (BPR)</h5>
+  <p>
+    Beca de mantención (dinero de libre disposición) para estudiantes con excelencia académica,
+    para apoyar su permanencia en el sistema educativo.
+  </p>
+  <p><strong>Requisitos de postulación (Educación Media):</strong></p>
+  <ul>
+    <li>Estudiante de 1° a 4° medio.</li>
+    <li>Promedio mínimo de 6,0 en el año académico anterior.</li>
+    <li>Alumno/a regular en establecimiento reconocido por MINEDUC.</li>
+    <li>Registro Social de Hogares (RSH) hasta el 40%.</li>
+  </ul>
+  <p><em><strong>¡Ojo!</strong> No existe postulación para Educación Superior; el ingreso es solo en Educación Media.</em></p>
+  <h5>2. Beca Indígena (BI)</h5>
+  <p>
+    Beca de mantención (dinero de libre disposición) para estudiantes que acrediten ascendencia
+    indígena ante CONADI (registro o validación).
+  </p>
+  <p><strong>Requisitos generales:</strong></p>
+  <ul>
+    <li>Acreditar ascendencia indígena (conadi.oficinainternet1.cl o certificado de comunidad).</li>
+    <li>Registro Social de Hogares (RSH) hasta el 60%.</li>
+  </ul>
+  <p><strong>Educación Básica y Media:</strong></p>
+  <ul>
+    <li>Desde 5° básico (pueblos Yagán y Kawésqar desde 1° básico, ¡acceso garantizado!).</li>
+    <li>Promedio mínimo 5,0.</li>
+    <li>Alumno/a regular en SLEP o establecimiento subvencionado MINEDUC.</li>
+  </ul>
+  <p><strong>Educación Superior:</strong></p>
+  <ul>
+    <li>Promedio mínimo 5,0 para 1° año, o 4,5 si ya cursa Educación Superior.</li>
+    <li>Estudiante de IES reconocida por MINEDUC.</li>
+  </ul>
+  <h5>3. Fechas de postulación y entrega de documentos</h5>
+  <ul>
+    <li><strong>1° periodo:</strong> del 01 de diciembre de 2026 al 12 de marzo de 2027.</li>
+    <li><strong>2° periodo:</strong> del 14 de junio de 2027 al 13 de septiembre de 2027.</li>
+  </ul>
+  <p><strong>¡Revisa tus documentos con tiempo y postula en línea!</strong></p>
+  <p>JUNAEB · Gobierno de Chile</p>
+</div>`,
+  },
+  {
     id: 22,
     titulo: "Beneficio Alimentación Escolar JUNAEB 2027",
     fecha: "10-12-2026",

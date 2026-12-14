@@ -333,8 +333,53 @@ button.nav-link.dropdown-toggle {
   }
 }
 
-/* Tablet denser layout */
-@media (min-width: 992px) and (max-width: 1199px) {
+/* Laptop / tablet horizontal: el menú completo no cabe entre 992 y 1300 px.
+   Se compacta y se ocultan las redes (siguen en el footer) para evitar
+   scroll horizontal. */
+@media (min-width: 992px) and (max-width: 1299.98px) {
+  .site-navbar__socials {
+    display: none !important;
+  }
+
+  .site-navbar__toolbar {
+    margin-left: 0.5rem;
+  }
+}
+
+/* En escritorio el nombre completo solo cabe desde ~1550 px; antes se veía
+   truncado ("L…", "Liceo Exp…"). En ese rango se muestra solo el logo. */
+@media (min-width: 992px) and (max-width: 1549.98px) {
+  .site-navbar__brand-text {
+    display: none;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1079.98px) {
+  .site-navbar .nav-link {
+    padding: 0.45rem 0.4rem !important;
+    font-size: 0.88rem;
+  }
+
+  .site-navbar__brand {
+    margin-right: 0;
+  }
+
+  .site-navbar__toolbar {
+    margin-left: 0.25rem;
+    gap: 0.3rem;
+  }
+
+  .site-navbar__portals {
+    gap: 0.3rem;
+  }
+
+  .site-navbar .portal-btn {
+    padding: 0.35rem 0.55rem;
+    font-size: 0.76rem;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
   .site-navbar .nav-link {
     padding: 0.45rem 0.6rem !important;
     font-size: 0.92rem;
