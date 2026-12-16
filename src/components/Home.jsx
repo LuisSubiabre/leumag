@@ -35,11 +35,11 @@ import "./Home.css";
 // Video de fondo de la sección "Nuestra identidad".
 const IDENTIDAD_VIDEO_ID = "nhaaBQ2o0zE";
 
-const SHOW_HOME_MODAL = false;
+const SHOW_HOME_MODAL = true;
 const HOME_MODAL = {
-  title: "Beneficio Alimentación Escolar JUNAEB 2027",
+  title: "Horarios de Atención a Apoderados · Recaudación Diciembre 2026",
   //youtubeId: "RHJzWcEYY9w",
-  image: "/comunicados/junaeb-alimentacion-2027.png",
+  image: "/comunicados/horarios-recaudacion-diciembre-2026.png",
 };
 
 const FELICITACIONES_FORM_URL =

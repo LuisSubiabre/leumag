@@ -1,5 +1,40 @@
 export const comunicados = [
   {
+    id: 24,
+    titulo: "Horarios de Atención a Apoderados · Recaudación Diciembre 2026",
+    fecha: "16-12-2026",
+    img: "/comunicados/horarios-recaudacion-diciembre-2026.png",
+    contenido: `<div>
+  <p>
+    Informamos los <strong>horarios de atención a apoderados de Recaudación</strong> durante diciembre de 2026.
+  </p>
+  <h5>Horarios de atención</h5>
+  <ul>
+    <li><strong>Miércoles 16 al miércoles 23:</strong> de 08:30 a 13:00 hrs.</li>
+    <li><strong>Lunes 28 y martes 29:</strong> de 08:30 a 12:00 hrs.</li>
+    <li><strong>Jueves 24, viernes 25, miércoles 30 y jueves 31:</strong> no habrá atención.</li>
+  </ul>
+  <h5>Formas de pago</h5>
+  <p><strong>1) Transferencia bancaria o depósito directo</strong></p>
+  <ul>
+    <li>Banco: Scotiabank</li>
+    <li>RUT: 65.471.020-1</li>
+    <li>Nombre: FUDE - UMAG</li>
+    <li>Cuenta corriente: 00064014056</li>
+    <li>Correo: <a href="mailto:pagoarancel@liceoexperimental.cl">pagoarancel@liceoexperimental.cl</a></li>
+    <li>Mensaje: indicar nombre o RUT del alumno, curso y mes que paga.</li>
+  </ul>
+  <p><strong>2) Tarjeta de débito/crédito, pago con cheque al día o efectivo.</strong></p>
+  <p><strong>3) Pago parcial de deuda o repactación.</strong></p>
+  <h5>Oficina de Administración</h5>
+  <ul>
+    <li>Dirección: Angamos N° 131</li>
+    <li>Teléfono: 61 2 240075</li>
+    <li>Correo: <a href="mailto:pagoarancel@liceoexperimental.cl">pagoarancel@liceoexperimental.cl</a></li>
+  </ul>
+</div>`,
+  },
+  {
     id: 23,
     titulo: "Renovación / Postulación Becas de Mantención JUNAEB 2026-2027",
     fecha: "11-12-2026",
