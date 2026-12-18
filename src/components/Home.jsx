@@ -73,6 +73,7 @@ const ACCESOS_RAPIDOS = [
     hint: "Cursos",
     icon: FaClock,
     tone: "horarios",
+    hidden: true,
   },
   {
     to: "/CalendarioOficial",
@@ -87,11 +88,12 @@ const ACCESOS_RAPIDOS = [
     hint: "Fechas",
     icon: FaClipboardList,
     tone: "evaluaciones",
+    hidden: true,
   },
   {
     to: "/Materiales",
     label: "Materiales",
-    hint: "Útiles",
+    hint: "y Plan Lector 2027",
     icon: FaFolderOpen,
     tone: "materiales",
   },
@@ -177,7 +179,7 @@ function Home() {
       <section className="home-block home-block--access" aria-label="Accesos frecuentes">
         <div className="home-wrap">
           <nav className="home-access" aria-label="Accesos frecuentes">
-            {ACCESOS_RAPIDOS.map(({ to, href, label, hint, icon: Icon, tone }) => {
+            {ACCESOS_RAPIDOS.filter((a) => !a.hidden).map(({ to, href, label, hint, icon: Icon, tone }) => {
               const className = `home-access__item home-access__item--${tone}`;
               const content = (
                 <>
