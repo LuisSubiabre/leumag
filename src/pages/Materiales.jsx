@@ -1,4 +1,4 @@
-import { FaBookOpen, FaLanguage, FaListUl, FaPencilRuler } from "react-icons/fa";
+import { FaBook, FaBookOpen, FaListUl, FaPencilRuler } from "react-icons/fa";
 import { LinkCard, Page, PageHeader, PageNav, Section } from "../components/ui/Page";
 
 const DOCS = "/docs/materiales2027";
@@ -7,7 +7,7 @@ const INGLES = `${DOCS}/Textos-de-Ingles-2027.pdf`;
 const TIPOS = {
   lista: { icon: FaListUl, tone: "blue", action: "Ver lista" },
   lector: { icon: FaBookOpen, tone: "green", action: "Ver plan lector" },
-  ingles: { icon: FaLanguage, tone: "purple", action: "Ver textos" },
+  ingles: { icon: FaBook, tone: "purple", action: "Ver textos" },
 };
 
 const NIVELES = [
@@ -18,7 +18,7 @@ const NIVELES = [
     items: [
       { tipo: "lista", titulo: "Materiales NT 1", href: `${DOCS}/LM-NT1-2027.pdf` },
       { tipo: "lista", titulo: "Materiales NT 2", href: `${DOCS}/LM-NT2-2027.pdf` },
-      { tipo: "ingles", titulo: "Textos de Inglés", href: INGLES },
+      { tipo: "ingles", titulo: "Textos de Inglés NT1 a 8vo", href: INGLES },
     ],
   },
   {
@@ -34,7 +34,7 @@ const NIVELES = [
       { tipo: "lista", titulo: "6to Básico", href: `${DOCS}/LM-6-basico-2027.pdf` },
       { tipo: "lista", titulo: "7mo Básico", href: `${DOCS}/LM-7-basico-2027.pdf` },
       { tipo: "lista", titulo: "8vo Básico", href: `${DOCS}/LM-8-basico-2027.pdf` },
-      { tipo: "ingles", titulo: "Textos de Inglés 1ero a 6to", href: INGLES },
+      { tipo: "ingles", titulo: "Textos de Inglés NT1 a 8vo", href: INGLES },
       { tipo: "lector", titulo: "Plan Lector 1ero a 4to", href: `${DOCS}/PlanLector-1a4EGB-2027.pdf` },
       { tipo: "lector", titulo: "Plan Lector 5to a 8vo", href: `${DOCS}/PlanLector-5a8EGB-2027.pdf` },
     ],
