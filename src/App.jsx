@@ -1,6 +1,11 @@
 import { lazy, Suspense } from "react";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  Outlet,
+} from "react-router-dom";
 import NavbarTop from "./components/NavbarTop";
 import Home from "./components/Home";
 import { Header } from "./components/Header";
@@ -35,16 +40,33 @@ const Anexos = lazy(() => import("./pages/Anexos"));
 const BecaVulnerabilidad = lazy(() => import("./pages/BecaVulnerabilidad"));
 const DocumentosPage = lazy(() => import("./pages/DocumentosPage"));
 const Acle = lazy(() => import("./pages/Acle"));
+const Plataformas = lazy(() => import("./pages/Plataformas"));
+
+const cargando = <div className="container py-5 text-center">Cargando…</div>;
+
+// Menú, encabezado y pie comunes a todas las páginas del sitio
+function Sitio() {
+  return (
+    <>
+      <NavbarTop />
+      <Header />
+      <Suspense fallback={cargando}>
+        <Outlet />
+      </Suspense>
+      <Footer />
+    </>
+  );
+}
 
 function App() {
   return (
     <Router>
       <ScrollToTop />
-      <NavbarTop />
-      <Header />
- 
-      <Suspense fallback={<div className="container py-5 text-center">Cargando…</div>}>
+      <Suspense fallback={cargando}>
       <Routes>
+        {/* Página completa, sin el menú ni el pie del sitio */}
+        <Route path="/Plataformas" element={<Plataformas />} />
+        <Route element={<Sitio />}>
         <Route path="/" element={<Home />} />
         <Route path="/Nosotros" element={<Nosotros />} />
         <Route path="/Estamentos" element={<EstamentosPage />} />
@@ -73,9 +95,9 @@ function App() {
         <Route path="/Booktuber" element={<Booktuber />} />
         <Route path="/anexos" element={<Anexos />} />
         <Route path="*" element={<NotFound />} /> {/* Ruta para manejar 404 */}
+        </Route>
       </Routes>
       </Suspense>
-      <Footer />
     </Router>
   );
 }

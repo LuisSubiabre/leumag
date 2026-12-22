@@ -53,19 +53,6 @@ const NAV_ITEMS = [
   { type: "link", label: "Contacto", to: "/Contacto" },
 ];
 
-const PORTALS = [
-  {
-    label: "Kimche Familia",
-    href: "https://www.kimche.co/kimche-familia-ingreso-apoderados/",
-    primary: true,
-  },
-  {
-    label: "Portal Estudiante",
-    href: "https://estudiante.liceoexperimental.cl/",
-    primary: false,
-  },
-];
-
 const NavbarTop = () => {
   const [isDarkMode, setIsDarkMode] = useState(() => {
     const savedTheme = localStorage.getItem("theme");
@@ -162,10 +149,6 @@ const NavbarTop = () => {
         location.pathname.toLowerCase() === item.to.toLowerCase(),
     );
 
-  const openPortal = (href) => {
-    window.open(href, "_blank", "noopener,noreferrer");
-  };
-
   return (
     <nav
       ref={navRef}
@@ -205,25 +188,9 @@ const NavbarTop = () => {
           </button>
 
           <div className="site-navbar__portals d-none d-lg-flex">
-            {PORTALS.map((portal) => (
-              <button
-                key={portal.label}
-                type="button"
-                className={`portal-btn ${
-                  portal.primary
-                    ? "portal-btn--primary"
-                    : "portal-btn--secondary"
-                }`}
-                onClick={() => openPortal(portal.href)}
-              >
-                {portal.label}
-                <FontAwesomeIcon
-                  icon={faExternalLinkAlt}
-                  className="portal-btn__icon"
-                  aria-hidden="true"
-                />
-              </button>
-            ))}
+            <Link className="portal-btn portal-btn--primary" to="/Plataformas">
+              Plataformas
+            </Link>
           </div>
 
           <button
@@ -348,25 +315,12 @@ const NavbarTop = () => {
 
           <div className="d-lg-none mobile-menu-footer">
             <div className="mobile-portals">
-              {PORTALS.map((portal) => (
-                <button
-                  key={portal.label}
-                  type="button"
-                  className={`portal-btn w-100 ${
-                    portal.primary
-                      ? "portal-btn--primary"
-                      : "portal-btn--secondary"
-                  }`}
-                  onClick={() => openPortal(portal.href)}
-                >
-                  {portal.label}
-                  <FontAwesomeIcon
-                    icon={faExternalLinkAlt}
-                    className="portal-btn__icon"
-                    aria-hidden="true"
-                  />
-                </button>
-              ))}
+              <Link
+                className="portal-btn portal-btn--primary w-100"
+                to="/Plataformas"
+              >
+                Plataformas
+              </Link>
             </div>
           </div>
         </div>

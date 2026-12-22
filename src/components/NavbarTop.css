@@ -236,14 +236,10 @@ button.nav-link.dropdown-toggle {
   font-weight: 600;
   font-size: 0.875rem;
   white-space: nowrap;
+  text-decoration: none;
   border: 1px solid transparent;
   cursor: pointer;
   transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
-}
-
-.portal-btn__icon {
-  font-size: 0.7rem;
-  opacity: 0.75;
 }
 
 .portal-btn--primary {
@@ -257,18 +253,6 @@ button.nav-link.dropdown-toggle {
   background: #0069d9;
   color: #fff;
   transform: translateY(-1px);
-}
-
-.portal-btn--secondary {
-  background: transparent;
-  color: #007bff;
-  border-color: rgba(0, 123, 255, 0.45);
-}
-
-.portal-btn--secondary:hover,
-.portal-btn--secondary:focus-visible {
-  background: rgba(0, 123, 255, 0.08);
-  color: #0056b3;
 }
 
 .mobile-menu-footer {
@@ -389,10 +373,6 @@ button.nav-link.dropdown-toggle {
     padding: 0.4rem 0.7rem;
     font-size: 0.8rem;
   }
-
-  .portal-btn__icon {
-    display: none;
-  }
 }
 
 /* Mobile */
@@ -473,11 +453,6 @@ button.nav-link.dropdown-toggle {
   background: #90caf9;
   color: #102a43;
   box-shadow: none;
-}
-
-[data-bs-theme="dark"] .portal-btn--secondary {
-  color: #90caf9;
-  border-color: rgba(144, 202, 249, 0.45);
 }
 
 [data-bs-theme="dark"] .theme-toggle:hover,
